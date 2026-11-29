@@ -12,6 +12,7 @@
  * - impact      One line on what you did. Wrap numbers and outcomes in **double asterisks**
  *               to set them in white.
  * - points      Optional small bullets under the impact line (same ** emphasis).
+ * - stack       Technologies, shown as a short mono line; keep it to the 5–6 that matter.
  */
 
 // Logos are each company's own site icon, saved in src/assets/logos/.
@@ -28,7 +29,7 @@ export const experience = [
     period: 'Nov. 2025 - Present',
     current: true,
     roles: ['Software Engineer'],
-    // TODO(owner): swap in a line about what you build at Counsel.
+    // TODO(owner): swap in a line about what you build at Counsel, and add its `stack`.
     impact:
       'AI-native primary care, pairing medical AI with expert physicians. Acquired by **Oura Health**.',
   },
@@ -45,6 +46,7 @@ export const experience = [
       'Designed APIs and orchestrated end-to-end workflows across Lob’s platform.',
       'Shipped critical fixes that improved **system reliability** and print-partner integrations.',
     ],
+    stack: ['hapi.js', 'golang', 'typescript', 'postgres', 'terraform', 'nomad', 'sqs'],
   },
   {
     company: 'Zebra Technologies',
@@ -59,5 +61,6 @@ export const experience = [
       'Led the project’s **full lifecycle**, from backend integration to frontend UI/UX design.',
       'Mentored an intern through development workflows, code quality, and agile practices.',
     ],
+    stack: ['llm', 'python', 'node.js', 'postgres', 'gcp', 'docker'],
   },
 ];
