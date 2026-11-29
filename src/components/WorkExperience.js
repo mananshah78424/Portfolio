@@ -4,8 +4,9 @@ import { HoverItem, HoverList } from './HoverList';
 import { Emphasis, Section } from './ui';
 
 /**
- * Work history as flat rows: logo, company, title and dates, one line of impact and a few
- * small points. Each row links to the company; a single highlight glides between rows on hover.
+ * Work history as flat rows: logo, company, title and dates, one line of impact, a few
+ * small points and the stack. Each row links to the company; a single highlight glides
+ * between rows on hover.
  */
 export default function WorkExperience() {
   return (
@@ -72,6 +73,10 @@ function JobRow({ job }) {
               </li>
             ))}
           </ul>
+        )}
+
+        {job.stack?.length > 0 && (
+          <p className="mt-3 text-[11px] text-gray-4">{job.stack.join(' / ')}</p>
         )}
       </div>
     </a>
