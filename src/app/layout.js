@@ -23,7 +23,16 @@ const caveat = Caveat({
 
 const title = `${site.name} Portfolio`;
 
+// Absolute base for link-preview image URLs. Netlify sets URL to the site's main address
+// (the custom domain once one is added); Vercel exposes its production host instead.
+const siteUrl =
+  process.env.URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : 'http://localhost:3000');
+
 export const metadata = {
+  metadataBase: new URL(siteUrl),
   title,
   description: site.description,
   authors: [{ name: site.name, url: links.github }],
